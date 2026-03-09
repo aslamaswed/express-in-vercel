@@ -20,10 +20,10 @@ app.get('/',(req,res)=>{
   res.send('hello hash')
 });
 
+connectDb();
 
-app.listen(port,()=>{
-  connectDb();
-  console.log(`server is running on http://localhost:${port}`)
-})
+// app.listen(port,()=>{
+//   console.log(`server is running on http://localhost:${port}`)
+// })
 
-//  export default  app;
+ export default  app;
